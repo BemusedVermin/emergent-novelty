@@ -53,7 +53,7 @@ flux-rs = { git = "https://github.com/flux-rs/flux.git", rev = "0dcdeaa512e7661b
 # (not `creusot-contracts`) is what verified projects depend on.
 # LGPL-2.1-or-later. Pulled in only when the `creusot` feature is on;
 # never linked into a default or release build.
-creusot-std = { version = "0.11.0", optional = true }
+creusot-std = { version = "0.12.0", optional = true }
 
 # Consulted by the `cargo flux` driver only; ignored by stock cargo.
 # Setting `enabled = true` makes `cargo flux` verify this crate; without
